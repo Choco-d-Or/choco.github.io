@@ -19,6 +19,6 @@ swapBtn.addEventListener("click", () => {
 
   isAlt = !isAlt;
   swapBtn.textContent = isAlt
-    ? "Switch to Original Images"
-    : "Switch to Alternative Images";
+    ? "ქართული"
+    : "English";
 });
