@@ -1,9 +1,20 @@
+body {
+  background-color: #7a3145; /* Hex color */
+}
+
 img {
   display: block;
   max-width: 100%;
   height: auto;
 }
 
-body {
-  background-color: #7a3145; /* Hex color */
+img.swappable {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+#swap-all-btn {
+  padding: 10px 16px;
+  cursor: pointer;
 }
