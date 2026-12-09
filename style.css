@@ -1,5 +1,13 @@
 body {
-  background-color: #7a3145; /* Hex color */
+  margin: 0;
+  background-color: #7a3145;
+}
+
+.menu-image {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  box-shadow: 0 0 24px 12px #7a3145;
 }
 
 img {
