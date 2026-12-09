@@ -21,8 +21,30 @@ img.swappable {
   font-size: 2rem;
   line-height: 1;
   cursor: pointer;
+  flex-shrink: 0;
 }
 
 #swap-all-btn:hover {
   transform: scale(1.1);
 }
+
+.site-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between; /* or 'center' / 'flex-start' depending on layout */
+  gap: 12px;
+  padding: 12px 16px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 1; /* Keeps the logo centered while the button stays on the side */
+}
+
+.logo {
+  max-width: 260px;
+  height: auto;
+}
+
