@@ -5,8 +5,6 @@ let isAlt = false;
 console.log("Button found:", swapBtn, "Images found:", images.length);
 
 swapBtn.addEventListener("click", () => {
-  console.log("Button clicked!");
-
   images.forEach((img) => {
     const currentSrc = img.getAttribute("src");
     const altSrc = img.getAttribute("data-alt-src");
@@ -18,7 +16,9 @@ swapBtn.addEventListener("click", () => {
   });
 
   isAlt = !isAlt;
-  swapBtn.textContent = isAlt
-    ? "ქართული"
-    : "English";
+  swapBtn.textContent = isAlt ? "🇬🇪" : "🇬🇧";
+  swapBtn.setAttribute(
+    "aria-label",
+    isAlt ? "Switch to original images" : "Switch to alternative images"
+  );
 });
